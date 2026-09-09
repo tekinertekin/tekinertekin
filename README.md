@@ -4,7 +4,7 @@
 
 <h3>Open-source contributions</h3>
 
-**14+** merged pull requests across four organisations. **Click a logo to open that organisation's list of my merged pull requests.**
+**15+** merged pull requests across four organisations. **Click a logo to open that organisation's list of my merged pull requests.**
 
 <table>
   <tr>
@@ -13,7 +13,7 @@
         <img src="https://avatars.githubusercontent.com/u/848102?s=100" width="56" alt="NASA"><br>
         <b>NASA</b>
       </a><br>
-      <sub>F&prime; flight software &middot; 3 merged</sub>
+      <sub>F&prime; &amp; cFS flight software &middot; 4 merged</sub>
     </td>
     <td align="center" width="150">
       <a href="https://github.com/search?q=is%3Apr+author%3Atekinertekin+is%3Amerged+org%3Aroot-project&type=pullrequests">
