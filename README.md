@@ -47,6 +47,12 @@ Mostly numerical correctness and performance work: premature overflow in Bessel 
 
 It stores weights and activations in narrow formats (fp8, fp4, and a block-scaled variant) and runs dense and convolutional layers over them with hand-written NEON kernels. Every performance claim in the repository is backed by a paired randomised measurement against a same-binary control, and results that did not survive that test are documented as rejected rather than removed.
 
+<h3>rubicon</h3>
+
+[**rubicon**](https://github.com/tekinertekin/rubicon) — a small agent that decides its own steps and escalates to a human when it isn't sure, written in Python on LangGraph.
+
+It classifies an arXiv paper into its subject area from the abstract alone, over real arXiv data: it retrieves similar papers, judges its own confidence, and then chooses what to do next — commit the answer, gather more evidence, or hand the case to a person. On the confident band it decides on its own at 88.1% accuracy and routes the uncertain ~30% to a human. Wiring a local 7B model to override the confident picks lowered accuracy, so that path is kept opt-in and the result is documented rather than dropped — the same paired-measurement discipline as mantissa.
+
 <h3>Education</h3>
 
 <table>
