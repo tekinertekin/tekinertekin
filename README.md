@@ -67,7 +67,7 @@ It classifies an arXiv paper into its subject area from the abstract alone, over
     <td width="120" align="center">
       <a href="https://www.cs.hacettepe.edu.tr/"><img src="assets/hacettepe.png" width="44" alt="Hacettepe University"></a>
     </td>
-    <td><b>PhD, Computer Engineering</b> — <a href="https://www.cs.hacettepe.edu.tr/">Hacettepe University</a>, 2021 – present<br><sub>Thesis in progress. Two papers published in 2026: <a href="https://doi.org/10.3390/app16178542">Concept Tree Learner (CTL)</a> in <i>Applied Sciences</i> and a CNN study on bone scintigraphy in <i>Technology and Health Care</i>.</sub></td>
+    <td><b>PhD, Computer Engineering</b> — <a href="https://www.cs.hacettepe.edu.tr/">Hacettepe University</a>, 2021 – present<br><sub>Thesis in progress. First paper published in <i>Applied Sciences</i>, 2026 — <a href="https://doi.org/10.3390/app16178542">Concept Tree Learner (CTL)</a>.</sub></td>
   </tr>
   <tr>
     <td width="120" align="center">
