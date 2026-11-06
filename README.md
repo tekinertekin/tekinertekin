@@ -4,7 +4,7 @@
 
 <h3>Open-source contributions</h3>
 
-**16** merged pull requests across five organisations. **Click a logo to open that organisation's list of my merged pull requests.**
+**16+** merged pull requests across five organisations. **Click a logo to open that organisation's list of my merged pull requests.**
 
 <table>
   <tr>
