@@ -4,7 +4,7 @@
 
 <h3>Open-source contributions</h3>
 
-**15+** merged pull requests across four organisations. **Click a logo to open that organisation's list of my merged pull requests.**
+**16** merged pull requests across five organisations. **Click a logo to open that organisation's list of my merged pull requests.**
 
 <table>
   <tr>
@@ -36,10 +36,17 @@
       </a><br>
       <sub>ggml-org &middot; 2 merged</sub>
     </td>
+    <td align="center" width="150">
+      <a href="https://github.com/search?q=is%3Apr+author%3Atekinertekin+is%3Amerged+org%3Aesa&type=pullrequests">
+        <img src="https://avatars.githubusercontent.com/u/3287599?s=100" width="56" alt="ESA"><br>
+        <b>ESA</b>
+      </a><br>
+      <sub>pykep astrodynamics &middot; 1 merged</sub>
+    </td>
   </tr>
 </table>
 
-Mostly numerical correctness and performance work: premature overflow in Bessel functions, a flood fill that hung or leaked past its outline depending on the brush alpha, a socket timeout that was configured but never applied, generation settings an inference server accepted but never reported back, and a transposed convolution that silently computed only the first batch.
+Mostly numerical correctness and performance work: premature overflow in Bessel functions, a flood fill that hung or leaked past its outline depending on the brush alpha, a socket timeout that was configured but never applied, generation settings an inference server accepted but never reported back, and a transposed convolution that silently computed only the first batch, and an orbital-element check that rejected valid hyperbolae because it ran before the coordinate conversion.
 
 <h3>mantissa</h3>
 
@@ -60,7 +67,7 @@ It classifies an arXiv paper into its subject area from the abstract alone, over
     <td width="120" align="center">
       <a href="https://www.cs.hacettepe.edu.tr/"><img src="assets/hacettepe.png" width="44" alt="Hacettepe University"></a>
     </td>
-    <td><b>PhD, Computer Engineering</b> — <a href="https://www.cs.hacettepe.edu.tr/">Hacettepe University</a>, 2021 – present<br><sub>Thesis in progress. First paper published in <i>Applied Sciences</i>, 2026 — <a href="https://doi.org/10.3390/app16178542">Concept Tree Learner (CTL)</a>.</sub></td>
+    <td><b>PhD, Computer Engineering</b> — <a href="https://www.cs.hacettepe.edu.tr/">Hacettepe University</a>, 2021 – present<br><sub>Thesis in progress. Two papers published in 2026: <a href="https://doi.org/10.3390/app16178542">Concept Tree Learner (CTL)</a> in <i>Applied Sciences</i> and a CNN study on bone scintigraphy in <i>Technology and Health Care</i>.</sub></td>
   </tr>
   <tr>
     <td width="120" align="center">
@@ -78,6 +85,7 @@ It classifies an arXiv paper into its subject area from the abstract alone, over
 
 <h3>Publications</h3>
 
+- N. Mercan, A. Yurteri, M. Erol and M. T. Ertekin, **"Convolutional neural networks for classifying three-phase bone scintigraphy after total knee arthroplasty: A pilot study"**, *Technology and Health Care*, Sage, 2026. [doi:10.1177/09287329261505428](https://doi.org/10.1177/09287329261505428)
 - M. T. Ertekin and B. Genç, **"Concept Tree Learner (CTL): An Incremental and Interpretable Symbolic Framework for Binary String Rule Induction"**, *Applied Sciences*, vol. 16, no. 17, art. 8542, 2026. Open access, [doi:10.3390/app16178542](https://doi.org/10.3390/app16178542)
 - M. T. Ertekin and B. Genç, **"User Oriented Visualization of Very Large Spatial Data with Adaptive Voronoi Mapping (AVM)"**, in *Engineering Cyber-Physical Systems and Critical Infrastructures*, Springer, 2023, pp. 515–536. [doi:10.1007/978-3-031-31956-3_45](https://doi.org/10.1007/978-3-031-31956-3_45)
 - M. T. Ertekin, **"Çok Büyük Konumsal Verinin Kullanıcı Odaklı Görselleştirilmesi"**, MSc thesis, Institute of Informatics, Hacettepe University, 2020. In Turkish, [full text](https://openaccess.hacettepe.edu.tr/items/022b3198-c0ee-471c-ad53-7346c9ffef74)
