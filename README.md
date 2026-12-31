@@ -4,7 +4,7 @@
 
 <h3>Open-source contributions</h3>
 
-**19** contributions accepted across five organisations: **17** merged pull requests and **2** fixes adopted by the maintainer. **Click a logo to open the list of pull requests.**
+**19+** contributions accepted across five organisations: **17** merged pull requests and **2** fixes adopted by the maintainer. **Click a logo to open the list of pull requests.**
 
 **Merged pull requests**
 
