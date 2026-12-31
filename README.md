@@ -1,6 +1,6 @@
 <h1>Tekin Ertekin</h1>
 
-<p><b>Software Engineer</b> — 12+ years building production systems. Currently working on low-precision numerics and machine-learning infrastructure in C.</p>
+<p><b>Software Engineer</b> — 13+ years building production systems. Currently working on low-precision numerics and machine-learning infrastructure in C.</p>
 
 <h3>Open-source contributions</h3>
 
