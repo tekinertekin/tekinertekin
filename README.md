@@ -51,7 +51,7 @@
 <table>
   <tr>
     <td align="center" width="150">
-      <a href="https://github.com/search?q=is%3Apr+author%3Atekinertekin+is%3Aclosed+is%3Aunmerged+repo%3Aesa%2Fpykep+closed%3A%3C%3D2026-12-31&type=pullrequests">
+      <a href="https://github.com/search?q=is%3Apr+author%3Atekinertekin+is%3Aclosed+is%3Aunmerged+repo%3Aesa%2Fpykep+created%3A%3C%3D2026-12-31&type=pullrequests">
         <img src="https://avatars.githubusercontent.com/u/3287599?s=100" width="56" alt="ESA"><br>
         <b>ESA</b>
       </a><br>
