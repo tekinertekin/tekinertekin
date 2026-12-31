@@ -4,7 +4,9 @@
 
 <h3>Open-source contributions</h3>
 
-**17+** merged pull requests across five organisations. **Click a logo to open that organisation's list of my merged pull requests.**
+**19** contributions accepted across five organisations: **17** merged pull requests and **2** fixes adopted by the maintainer. **Click a logo to open the list of pull requests.**
+
+**Merged pull requests**
 
 <table>
   <tr>
@@ -46,7 +48,7 @@
   </tr>
 </table>
 
-**Fixes adopted by maintainers.** The pull request was closed and the maintainer landed the fix in their own.
+**Fixes adopted by the maintainer** — my pull request was closed and the fix landed in the maintainer's own.
 
 <table>
   <tr>
@@ -55,7 +57,7 @@
         <img src="https://avatars.githubusercontent.com/u/3287599?s=100" width="56" alt="ESA"><br>
         <b>ESA</b>
       </a><br>
-      <sub>pykep astrodynamics &middot; 2 adopted</sub><br>
+      <sub>pykep &middot; 2 adopted</sub><br>
       <sub>landed in <a href="https://github.com/esa/pykep/pull/239">#239</a>, <a href="https://github.com/esa/pykep/pull/256">#256</a></sub>
     </td>
   </tr>
