@@ -46,6 +46,21 @@
   </tr>
 </table>
 
+**Fixes adopted by maintainers.** The pull request was closed and the maintainer landed the fix in their own.
+
+<table>
+  <tr>
+    <td align="center" width="150">
+      <a href="https://github.com/search?q=is%3Apr+author%3Atekinertekin+is%3Aclosed+is%3Aunmerged+repo%3Aesa%2Fpykep+closed%3A%3C%3D2026-12-31&type=pullrequests">
+        <img src="https://avatars.githubusercontent.com/u/3287599?s=100" width="56" alt="ESA"><br>
+        <b>ESA</b>
+      </a><br>
+      <sub>pykep astrodynamics &middot; 2 adopted</sub><br>
+      <sub>landed in <a href="https://github.com/esa/pykep/pull/239">#239</a>, <a href="https://github.com/esa/pykep/pull/256">#256</a></sub>
+    </td>
+  </tr>
+</table>
+
 Mostly numerical correctness and performance work: premature overflow in Bessel functions, a flood fill that hung or leaked past its outline depending on the brush alpha, a socket timeout that was configured but never applied, generation settings an inference server accepted but never reported back, and a transposed convolution that silently computed only the first batch, and an orbital-element check that rejected valid hyperbolae because it ran before the coordinate conversion.
 
 <h3>mantissa</h3>
